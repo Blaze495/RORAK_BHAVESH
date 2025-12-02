@@ -1,0 +1,20 @@
+# Gradle files
+gradle/wrapper/*.zip
+build/
+.gradle/
+
+# IDE files
+.idea/
+.vscode/
+
+# Android specific
+local.properties
+*.apk
+*.aar
+
+# Build artifacts
+*.class
+*.dex
+
+# Misc
+.DS_Store

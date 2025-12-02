@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">RORAK</string>
+
+    <string name="settings_title">Settings &amp; Debug</string>
+    <string name="sound_alerts">Sound alerts</string>
+    <string name="vibration_alerts">Vibration alerts</string>
+    <string name="logging_verbose">Verbose logging &amp; raw JSON</string>
+    <string name="packet_interval">Packet interval (ms)</string>
+    <string name="packet_interval_hint">Enter interval in ms</string>
+    <string name="apply_changes">Apply</string>
+
+</resources>

@@ -1,0 +1,236 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.yourname.rorak.debug"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- Wi-Fi Direct hardware requirement -->
+12    <uses-feature
+12-->D:\RORAK\app\src\main\AndroidManifest.xml:6:5-8:35
+13        android:name="android.hardware.wifi.direct"
+13-->D:\RORAK\app\src\main\AndroidManifest.xml:7:9-52
+14        android:required="true" />
+14-->D:\RORAK\app\src\main\AndroidManifest.xml:8:9-32
+15
+16    <!-- Permissions -->
+17    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+17-->D:\RORAK\app\src\main\AndroidManifest.xml:11:5-79
+17-->D:\RORAK\app\src\main\AndroidManifest.xml:11:22-76
+18    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+18-->D:\RORAK\app\src\main\AndroidManifest.xml:12:5-81
+18-->D:\RORAK\app\src\main\AndroidManifest.xml:12:22-78
+19    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+19-->D:\RORAK\app\src\main\AndroidManifest.xml:13:5-76
+19-->D:\RORAK\app\src\main\AndroidManifest.xml:13:22-73
+20    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+20-->D:\RORAK\app\src\main\AndroidManifest.xml:14:5-76
+20-->D:\RORAK\app\src\main\AndroidManifest.xml:14:22-73
+21
+22    <!-- For Wi-Fi Direct scanning (Android 13+) -->
+23    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" />
+23-->D:\RORAK\app\src\main\AndroidManifest.xml:17:5-78
+23-->D:\RORAK\app\src\main\AndroidManifest.xml:17:22-75
+24
+25    <!-- Foreground service permissions -->
+26    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+26-->D:\RORAK\app\src\main\AndroidManifest.xml:20:5-77
+26-->D:\RORAK\app\src\main\AndroidManifest.xml:20:22-74
+27    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+27-->D:\RORAK\app\src\main\AndroidManifest.xml:21:5-86
+27-->D:\RORAK\app\src\main\AndroidManifest.xml:21:22-83
+28    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+28-->D:\RORAK\app\src\main\AndroidManifest.xml:22:5-87
+28-->D:\RORAK\app\src\main\AndroidManifest.xml:22:22-84
+29
+30    <!-- Other system permissions -->
+31    <uses-permission android:name="android.permission.WAKE_LOCK" />
+31-->D:\RORAK\app\src\main\AndroidManifest.xml:25:5-68
+31-->D:\RORAK\app\src\main\AndroidManifest.xml:25:22-65
+32    <uses-permission android:name="android.permission.VIBRATE" />
+32-->D:\RORAK\app\src\main\AndroidManifest.xml:26:5-66
+32-->D:\RORAK\app\src\main\AndroidManifest.xml:26:22-63
+33
+34    <!-- REMOVE Bluetooth flags — only for API 31+, so we drop usesPermissionFlags -->
+35    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+35-->D:\RORAK\app\src\main\AndroidManifest.xml:29:5-73
+35-->D:\RORAK\app\src\main\AndroidManifest.xml:29:22-70
+36    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+36-->D:\RORAK\app\src\main\AndroidManifest.xml:30:5-76
+36-->D:\RORAK\app\src\main\AndroidManifest.xml:30:22-73
+37    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+37-->D:\RORAK\app\src\main\AndroidManifest.xml:31:5-78
+37-->D:\RORAK\app\src\main\AndroidManifest.xml:31:22-75
+38
+39    <permission
+39-->[androidx.core:core:1.13.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\f69de13a0777338136d2997ee5679603\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+40        android:name="com.yourname.rorak.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+40-->[androidx.core:core:1.13.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\f69de13a0777338136d2997ee5679603\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+41        android:protectionLevel="signature" />
+41-->[androidx.core:core:1.13.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\f69de13a0777338136d2997ee5679603\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+42
+43    <uses-permission android:name="com.yourname.rorak.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+43-->[androidx.core:core:1.13.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\f69de13a0777338136d2997ee5679603\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+43-->[androidx.core:core:1.13.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\f69de13a0777338136d2997ee5679603\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+44
+45    <application
+45-->D:\RORAK\app\src\main\AndroidManifest.xml:33:5-62:19
+46        android:name="com.yourname.rorak.MyApp"
+46-->D:\RORAK\app\src\main\AndroidManifest.xml:34:9-30
+47        android:allowBackup="true"
+47-->D:\RORAK\app\src\main\AndroidManifest.xml:35:9-35
+48        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+48-->[androidx.core:core:1.13.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\f69de13a0777338136d2997ee5679603\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+49        android:debuggable="true"
+50        android:extractNativeLibs="false"
+51        android:icon="@mipmap/ic_launcher"
+51-->D:\RORAK\app\src\main\AndroidManifest.xml:36:9-43
+52        android:label="@string/app_name"
+52-->D:\RORAK\app\src\main\AndroidManifest.xml:37:9-41
+53        android:roundIcon="@mipmap/ic_launcher"
+53-->D:\RORAK\app\src\main\AndroidManifest.xml:38:9-48
+54        android:supportsRtl="true"
+54-->D:\RORAK\app\src\main\AndroidManifest.xml:39:9-35
+55        android:testOnly="true"
+56        android:theme="@style/Theme.RORAK" >
+56-->D:\RORAK\app\src\main\AndroidManifest.xml:40:9-43
+57        <activity
+57-->D:\RORAK\app\src\main\AndroidManifest.xml:42:9-50:20
+58            android:name="com.yourname.rorak.ui.SplashActivity"
+58-->D:\RORAK\app\src\main\AndroidManifest.xml:43:13-46
+59            android:exported="true"
+59-->D:\RORAK\app\src\main\AndroidManifest.xml:44:13-36
+60            android:theme="@style/Theme.RORAK.Splash" >
+60-->D:\RORAK\app\src\main\AndroidManifest.xml:45:13-54
+61            <intent-filter>
+61-->D:\RORAK\app\src\main\AndroidManifest.xml:46:13-49:29
+62                <action android:name="android.intent.action.MAIN" />
+62-->D:\RORAK\app\src\main\AndroidManifest.xml:47:17-69
+62-->D:\RORAK\app\src\main\AndroidManifest.xml:47:25-66
+63
+64                <category android:name="android.intent.category.LAUNCHER" />
+64-->D:\RORAK\app\src\main\AndroidManifest.xml:48:17-77
+64-->D:\RORAK\app\src\main\AndroidManifest.xml:48:27-74
+65            </intent-filter>
+66        </activity>
+67        <activity
+67-->D:\RORAK\app\src\main\AndroidManifest.xml:52:9-85
+68            android:name="com.yourname.rorak.ui.PermissionsActivity"
+68-->D:\RORAK\app\src\main\AndroidManifest.xml:52:19-57
+69            android:exported="false" />
+69-->D:\RORAK\app\src\main\AndroidManifest.xml:52:58-82
+70        <activity
+70-->D:\RORAK\app\src\main\AndroidManifest.xml:53:9-78
+71            android:name="com.yourname.rorak.ui.MainActivity"
+71-->D:\RORAK\app\src\main\AndroidManifest.xml:53:19-50
+72            android:exported="false" />
+72-->D:\RORAK\app\src\main\AndroidManifest.xml:53:51-75
+73        <activity
+73-->D:\RORAK\app\src\main\AndroidManifest.xml:54:9-80
+74            android:name="com.yourname.rorak.ui.NearbyActivity"
+74-->D:\RORAK\app\src\main\AndroidManifest.xml:54:19-52
+75            android:exported="false" />
+75-->D:\RORAK\app\src\main\AndroidManifest.xml:54:53-77
+76        <activity
+76-->D:\RORAK\app\src\main\AndroidManifest.xml:55:9-82
+77            android:name="com.yourname.rorak.ui.SettingsActivity"
+77-->D:\RORAK\app\src\main\AndroidManifest.xml:55:19-54
+78            android:exported="false" />
+78-->D:\RORAK\app\src\main\AndroidManifest.xml:55:55-79
+79
+80        <service
+80-->D:\RORAK\app\src\main\AndroidManifest.xml:57:9-60:65
+81            android:name="com.yourname.rorak.services.RorakService"
+81-->D:\RORAK\app\src\main\AndroidManifest.xml:58:13-50
+82            android:exported="false"
+82-->D:\RORAK\app\src\main\AndroidManifest.xml:59:13-37
+83            android:foregroundServiceType="location|dataSync" />
+83-->D:\RORAK\app\src\main\AndroidManifest.xml:60:13-62
+84
+85        <provider
+85-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\d099f6cb2c32a7c4c7348ddffbad5a03\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+86            android:name="androidx.startup.InitializationProvider"
+86-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\d099f6cb2c32a7c4c7348ddffbad5a03\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+87            android:authorities="com.yourname.rorak.debug.androidx-startup"
+87-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\d099f6cb2c32a7c4c7348ddffbad5a03\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+88            android:exported="false" >
+88-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\d099f6cb2c32a7c4c7348ddffbad5a03\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+89            <meta-data
+89-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\d099f6cb2c32a7c4c7348ddffbad5a03\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+90-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\d099f6cb2c32a7c4c7348ddffbad5a03\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+91                android:value="androidx.startup" />
+91-->[androidx.emoji2:emoji2:1.3.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\d099f6cb2c32a7c4c7348ddffbad5a03\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+92            <meta-data
+92-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\da589819c5fee93ed98db0b4b1ed1829\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+93-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\da589819c5fee93ed98db0b4b1ed1829\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:30:17-78
+94                android:value="androidx.startup" />
+94-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\da589819c5fee93ed98db0b4b1ed1829\transformed\jetified-lifecycle-process-2.8.4\AndroidManifest.xml:31:17-49
+95            <meta-data
+95-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+97                android:value="androidx.startup" />
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+98        </provider>
+99
+100        <activity
+100-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\4f9491ec0aef97df31f1985f8b22f63f\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+101            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+101-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\4f9491ec0aef97df31f1985f8b22f63f\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+102            android:exported="false"
+102-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\4f9491ec0aef97df31f1985f8b22f63f\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+103            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+103-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\4f9491ec0aef97df31f1985f8b22f63f\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+104
+105        <meta-data
+105-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\6299f4f99e7d9629d914b6e7e2cbf99e\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+106            android:name="com.google.android.gms.version"
+106-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\6299f4f99e7d9629d914b6e7e2cbf99e\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+107            android:value="@integer/google_play_services_version" />
+107-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\6299f4f99e7d9629d914b6e7e2cbf99e\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+108
+109        <receiver
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+110            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+111            android:directBootAware="false"
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+112            android:enabled="true"
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+113            android:exported="true"
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+114            android:permission="android.permission.DUMP" >
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+116                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+117            </intent-filter>
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+119                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+120            </intent-filter>
+121            <intent-filter>
+121-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+122                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+123            </intent-filter>
+124            <intent-filter>
+124-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+125                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\bhavesh1209\.gradle\caches\8.13\transforms\e626d3a0891ff4b7f46c4dfe0d3276dc\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+126            </intent-filter>
+127        </receiver>
+128    </application>
+129
+130</manifest>

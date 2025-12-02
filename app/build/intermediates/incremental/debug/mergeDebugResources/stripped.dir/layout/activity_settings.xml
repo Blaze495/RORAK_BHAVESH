@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootSettings"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/settingsTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/settings_title"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="16dp" />
+
+        <!-- Sound Alerts -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchSound"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sound_alerts"
+            android:minHeight="48dp"
+            android:paddingVertical="6dp" />
+
+        <!-- Vibration Alerts -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchVibration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vibration_alerts"
+            android:minHeight="48dp"
+            android:paddingVertical="6dp" />
+
+        <!-- Logging Switch -->
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/switchLogging"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/logging_verbose"
+            android:minHeight="48dp"
+            android:paddingVertical="6dp" />
+
+        <!-- Packet Interval Label -->
+        <TextView
+            android:id="@+id/labelPacketInterval"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/packet_interval"
+            android:paddingTop="20dp"
+            android:paddingBottom="4dp" />
+
+        <!-- Packet Interval Input -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editPacketInterval"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number"
+                android:hint="@string/packet_interval_hint" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Apply Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/buttonApply"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/apply_changes"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+</ScrollView>

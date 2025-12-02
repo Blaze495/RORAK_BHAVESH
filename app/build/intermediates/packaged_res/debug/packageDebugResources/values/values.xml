@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#F9A825</color>
+    <color name="colorBackground">#121212</color>
+    <color name="colorPrimary">#1F2933</color>
+    <color name="colorPrimaryDark">#000000</color>
+    <dimen name="padding_default">16dp</dimen>
+    <string name="app_name">RORAK</string>
+    <string name="apply_changes">Apply</string>
+    <string name="logging_verbose">Verbose logging &amp; raw JSON</string>
+    <string name="packet_interval">Packet interval (ms)</string>
+    <string name="packet_interval_hint">Enter interval in ms</string>
+    <string name="settings_title">Settings &amp; Debug</string>
+    <string name="sound_alerts">Sound alerts</string>
+    <string name="vibration_alerts">Vibration alerts</string>
+    <style name="Theme.RORAK" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+    <style name="Theme.RORAK.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+    </style>
+</resources>
